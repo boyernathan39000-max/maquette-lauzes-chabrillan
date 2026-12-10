@@ -149,7 +149,9 @@ body{font-family:var(--f-corps)}
 @media (max-width:560px){.lz-alentours{grid-template-columns:1fr}.lz-alentour{min-height:300px}}
 
 /* ---------- contact ---------- */
-.contact{background:url(../assets/img/piscine-transats.jpg) center/cover no-repeat}
+.contact{background:linear-gradient(rgba(20,14,30,.3),rgba(20,14,30,.3)),url(../assets/img/piscine-transats.jpg) center/cover no-repeat}
+.contact .section__entete h2,.contact .section__entete .chapo,.contact .lz-contact__gauche .lz-avis,.contact .lz-contact__gauche .lz-avis blockquote,.contact .lz-contact__gauche .lz-avis__src,.contact .lz-contact__gauche .lz-avis__src b{color:#fff}
+.contact .lz-contact__gauche .lz-etoiles{color:#F6D9A8}
 .lz-contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,3.5vw,52px);align-items:start}
 .lz-contact__gauche{display:flex;flex-direction:column;gap:22px}
 .lz-ronds{display:flex;gap:12px;flex-wrap:wrap}
