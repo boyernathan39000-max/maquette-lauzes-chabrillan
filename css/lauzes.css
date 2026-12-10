@@ -149,7 +149,7 @@ body{font-family:var(--f-corps)}
 @media (max-width:560px){.lz-alentours{grid-template-columns:1fr}.lz-alentour{min-height:300px}}
 
 /* ---------- contact ---------- */
-.contact{background:linear-gradient(rgba(246,239,226,.78),rgba(246,239,226,.78)),url(../assets/img/vue-vignes.jpg) center/cover no-repeat}
+.contact{background:url(../assets/img/piscine-transats.jpg) center/cover no-repeat}
 .lz-contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,3.5vw,52px);align-items:start}
 .lz-contact__gauche{display:flex;flex-direction:column;gap:22px}
 .lz-ronds{display:flex;gap:12px;flex-wrap:wrap}
